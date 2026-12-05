@@ -4,7 +4,7 @@
 -e git+https://github.com/Carlos-Projects/mcpwn.git@f28cdfa867b6e9d40426c6ce251edb47a884675d#egg=mcpwn
 Jinja2==3.1.6
 httpx-sse==0.4.3
-httpx==0.28.1
+httpx==0.29.0
 mcp==1.27.1
 pytest-httpx==0.36.2
 rich==15.0.0
